@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tech Fest 2026 Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Purple header bar -->
+    <header class="topbar">Tech Fest 2026</header>
+
+    <!-- PAGE 1: Registration form -->
+    <main id="registerPage">
+        <h1>Register for Tech Fest 2026</h1>
+        <p class="subtitle">15 January 2027 | Saveetha Engineering College | Free Entry</p>
+
+        <form id="regForm" class="card" novalidate>
+
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" placeholder="Enter your full name">
+            <span class="error" id="nameError"></span>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email">
+            <span class="error" id="emailError"></span>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="10-digit phone number">
+            <span class="error" id="phoneError"></span>
+
+            <label for="college">College Name</label>
+            <input type="text" id="college" placeholder="Enter your college name">
+            <span class="error" id="collegeError"></span>
+
+            <label for="eventSelect">Select Event</label>
+            <select id="eventSelect">
+                <option value="">-- Choose an event --</option>
+                <option>Hackathon</option>
+                <option>Coding Contest</option>
+                <option>Web Design Challenge</option>
+                <option>Robotics Workshop</option>
+                <option>Technical Quiz</option>
+            </select>
+            <span class="error" id="eventError"></span>
+
+            <button type="submit">Register Now</button>
+        </form>
+    </main>
+
+    <!-- PAGE 2: Success message (hidden at first) -->
+    <main id="successPage" class="hidden">
+        <h1>Registration Successful!</h1>
+        <p class="subtitle">We have sent your ticket to your email.</p>
+
+        <div class="card success-card">
+            <div class="tick">✔</div>
+            <p class="thanks">Thank you, <strong id="showName"></strong>!</p>
+            <p>Event: <strong id="showEvent"></strong></p>
+            <p>Email: <strong id="showEmail"></strong></p>
+            <p class="see-you">See you at Tech Fest 2026!</p>
+            <button type="button" id="backBtn">Register Another Person</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
